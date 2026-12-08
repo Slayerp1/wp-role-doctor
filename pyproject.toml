@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wp-role-doctor"
+version = "1.0.0"
+description = "Audit a WordPress roles CSV export for custom roles holding a dangerous capability, built-in roles drifted from the WordPress core default capability sets, roles with zero users, roles with no capabilities, duplicate display names, custom roles colliding with a built-in slug, near-admin custom roles, legacy level capabilities, stale custom roles with zero users, and an administrator role with too many users"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+wp-role-doctor = "wp_role_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["wp_role_doctor"]

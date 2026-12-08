@@ -1,0 +1,22 @@
+role,display_name,user_count,capabilities,custom,created_date,last_modified
+administrator,Administrator,6,activate_plugins;create_users;delete_others_pages;delete_others_posts;delete_pages;delete_plugins;delete_posts;delete_private_pages;delete_private_posts;delete_published_pages;delete_published_posts;delete_themes;delete_users;edit_dashboard;edit_files;edit_others_pages;edit_others_posts;edit_pages;edit_plugins;edit_posts;edit_private_pages;edit_private_posts;edit_published_pages;edit_published_posts;edit_theme_options;edit_themes;edit_users;export;import;install_plugins;install_themes;list_users;manage_categories;manage_links;manage_options;moderate_comments;promote_users;publish_pages;publish_posts;read;read_private_pages;read_private_posts;remove_users;switch_themes;unfiltered_html;unfiltered_upload;update_core;update_plugins;update_themes;upload_files,no,2020-01-15,2026-12-01
+editor,Editor,3,delete_others_pages;delete_others_posts;delete_pages;delete_posts;delete_private_pages;delete_private_posts;delete_published_pages;delete_published_posts;edit_others_pages;edit_others_posts;edit_pages;edit_posts;edit_private_pages;edit_private_posts;edit_published_pages;edit_published_posts;install_plugins;level_7;manage_categories;moderate_comments;publish_pages;publish_posts;read;read_private_pages;read_private_posts;unfiltered_html;upload_files,no,2020-01-15,2026-12-01
+author,Author,2,delete_posts;delete_published_posts;edit_posts;edit_published_posts;publish_posts;read;upload_files,no,2020-01-15,2026-12-01
+contributor,Contributor,0,delete_posts;edit_posts;read,no,2020-01-15,2026-12-01
+subscriber,Subscriber,1,read,no,2020-01-15,2026-12-01
+shop_manager,Shop Manager,4,read;edit_posts;upload_files;manage_options;edit_products;publish_products,yes,2024-03-10,2026-11-20
+support_agent,Support Agent,2,read;edit_posts;install_plugins;unfiltered_html,yes,2024-05-01,2026-11-15
+seo_editor,SEO Editor,0,delete_others_pages;delete_others_posts;delete_pages;delete_posts;delete_private_pages;delete_private_posts;delete_products;delete_published_pages;delete_published_posts;edit_dashboard;edit_others_pages;edit_others_posts;edit_pages;edit_posts;edit_private_pages;edit_private_posts;edit_products;edit_published_pages;edit_published_posts;edit_shop_orders;edit_theme_options;edit_users;export;import;list_users;manage_categories;manage_links;manage_woocommerce;moderate_comments;publish_pages;publish_posts;publish_products;read;read_private_pages;read_private_posts;switch_themes;update_plugins;update_themes;upload_files;view_woocommerce_reports,yes,2023-01-10,2025-12-01
+content_manager,Content Manager,1,delete_others_pages;delete_others_posts;delete_pages;delete_posts;delete_private_pages;delete_private_posts;delete_products;delete_published_pages;delete_published_posts;edit_dashboard;edit_others_pages;edit_others_posts;edit_pages;edit_posts;edit_private_pages;edit_private_posts;edit_products;edit_published_pages;edit_published_posts;edit_shop_orders;edit_theme_options;edit_users;export;import;list_users;manage_categories;manage_links;manage_woocommerce;moderate_comments;publish_pages;publish_posts;publish_products;read;read_private_pages;read_private_posts;switch_themes;update_plugins;update_themes;upload_files,yes,2023-06-01,2026-11-25
+empty_role,Empty Role,2,,yes,2024-01-01,2026-11-01
+shop_manager_2,SHOP MANAGER,1,read;edit_posts,yes,2025-02-01,2026-10-15
+editor,Custom Editor,1,read;edit_posts;upload_files,yes,2025-03-01,2026-11-10
+legacy_role,Legacy Role,1,read;level_10,yes,2024-07-01,2026-11-05
+old_role_a,Old Role A,0,read;edit_posts,yes,2023-01-01,2025-12-06
+old_role_b,Old Role B,0,read;edit_posts,yes,2023-01-01,2025-12-05
+bad_row_only_three_fields,xxx,yyy
+,No Slug Role,1,read,yes,2024-01-01,2026-11-01
+bad_count,Bad Count,many,read,yes,2024-01-01,2026-11-01
+bad_custom,Bad Custom,1,read,perhaps,2024-01-01,2026-11-01
+bad_date,Bad Date,1,read,yes,2024-01-01,not-a-date
+bad_created,Bad Created,1,read,yes,not-a-date,2026-11-01
